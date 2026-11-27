@@ -4,6 +4,8 @@ REST API sederhana untuk mengelola katalog film dan ulasan pribadi. SceneIt memu
 
 Project ini dibuat sebagai Mini Project **Study Club Backend Basic** dengan menggunakan Node.js, Express.js, dan MongoDB.
 
+LINK Canva PPT: https://canva.link/spr2r90mfseh49b
+LINK Gdrive PPT: https://drive.google.com/drive/folders/1Ch7LDkrcCxIUiz2QcYR0CcUyYZok7Mvh?usp=sharing
 ---
 
 ## Deskripsi Project
@@ -131,7 +133,7 @@ MongoDB connected successfully
 
 ---
 
-## 🌐 API Endpoints
+## API Endpoints
 
 Base URL:
 
@@ -195,7 +197,7 @@ DELETE /api/reviews/:id
 
 ---
 
-## 🔎 Search dan Filtering
+## Search dan Filtering
 
 SceneIt mendukung pencarian dan filtering menggunakan query parameter.
 
@@ -255,7 +257,7 @@ Setiap dokumen juga memiliki field otomatis dari MongoDB/Mongoose:
 
 ---
 
-## 🧪 API Testing
+## API Testing
 
 Pengujian endpoint dilakukan menggunakan Postman.
 
