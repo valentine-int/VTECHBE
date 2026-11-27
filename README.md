@@ -283,3 +283,14 @@ Project menggunakan pendekatan modular dengan pemisahan tanggung jawab:
 - **Models** — Mendefinisikan schema dan berinteraksi dengan MongoDB.
 - **Config** — Mengatur koneksi database.
 - **Server** — Menginisialisasi Express, middleware, routes, dan server.
+
+---
+
+## Identitas
+
+**Nama:** Feby Valentine Samosir
+**NIM:** 2510511099
+
+Project: Study Club Backend Basic  
+Project Name: SceneIt — Movie Review API
+
