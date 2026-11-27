@@ -80,13 +80,13 @@ BE_TSCVtechfinal/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/valentine-int/VTECHBE
 ```
 
 ### 2. Masuk ke Folder Project
 
 ```bash
-cd BE_TSCVtechfinal
+cd VTECHBE
 ```
 
 ### 3. Install Dependencies
@@ -274,7 +274,7 @@ Pengujian mencakup:
 
 ---
 
-## 🏗️ Arsitektur
+## Arsitektur
 
 Project menggunakan pendekatan modular dengan pemisahan tanggung jawab:
 
@@ -283,19 +283,3 @@ Project menggunakan pendekatan modular dengan pemisahan tanggung jawab:
 - **Models** — Mendefinisikan schema dan berinteraksi dengan MongoDB.
 - **Config** — Mengatur koneksi database.
 - **Server** — Menginisialisasi Express, middleware, routes, dan server.
-
----
-
-## 👩‍💻 Developer
-
-**Nama:** [Nama Lengkap]  
-**NIM:** [NIM]
-
-Project: Study Club Backend Basic  
-Project Name: SceneIt — Movie Review API
-
----
-
-## 📄 License
-
-Project ini dibuat untuk keperluan pembelajaran dan Mini Project Study Club Backend Basic.
